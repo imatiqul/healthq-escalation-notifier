@@ -1,0 +1,11 @@
+# Decisions made inside this change. `agentic.py decision` writes this file, and a person may edit it.
+# It is part of the evidence of G5: the person who approves G5 approves what is decided here.
+schema: agentic-decision-log/1
+entries:
+- id: D-001
+  title: How is a notice sent? A3 leaves it to the plan, at G3, and no notice leaves this repository in this stage.
+  state: proposed
+  proposed_by: spec-author
+  affects:
+  - FR-001
+  source: https://github.com/imatiqul/healthq-escalation-notifier/blob/9d3319189a9368e4f871754c2c2396d9da028981/specs/001-escalation-notice/spec.md
