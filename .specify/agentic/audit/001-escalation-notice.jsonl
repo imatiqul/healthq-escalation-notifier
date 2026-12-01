@@ -1,0 +1,1 @@
+{"action":"gate.ready","actor":{"id":"brief","type":"kit"},"at":"2026-12-01T05:14:23Z","gate":"G1","hash":"sha256:ae1cb58ab4e44ab5ed2e5c91d467b15e25e43586a82bce24fb8457196868df16","prev":"sha256:0000000000000000000000000000000000000000000000000000000000000000","seq":1,"spec":"001-escalation-notice"}
