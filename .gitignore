@@ -1,0 +1,5 @@
+# Python compiles the kit's code where it runs; the compiled files belong to the machine.
+__pycache__/
+# Spec Kit leaves these empty lock files behind an install; they belong to the machine too.
+.specify/.step-install.lock
+.specify/.workflow-install.lock

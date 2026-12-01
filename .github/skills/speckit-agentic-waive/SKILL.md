@@ -1,0 +1,1 @@
+../../../.specify/extensions/agentic/.specify-dev/extension-skills/speckit-agentic-waive/SKILL.md

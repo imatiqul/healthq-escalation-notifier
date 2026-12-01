@@ -1,0 +1,23 @@
+schema: agentic-kit/1
+profile: lite            # lite | standard | regulated
+domain_packs: []
+enforcement:
+  adapter: github
+  repository: imatiqul/healthq-escalation-notifier    # owner/name
+  default_branch: main          # where merged work lands; on it the gate check also asks for G5 and G6
+upstream:
+  speckit: "1.4.3"
+gates:
+  single_approver_exception: allowed     # allowed | forbidden. One person holds every role here, so each decision states the exception
+  require_evidence_hash: false
+metrics:
+  - {id: lead-time-per-gate, source: audit-log}
+  - {id: rework-rate, source: audit-log}
+team:
+  runtimes:
+  - copilot
+  - sequential
+  mode: sequential
+  budget:
+    steps: 200
+    minutes: 240

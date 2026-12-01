@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "hooks": {
+    "preToolUse": [
+      {
+        "type": "command",
+        "bash": "python3 .specify/events.py speckit.agentic-team.guard pre_tool_use 60",
+        "powershell": "& 'python' '.specify/events.py' 'speckit.agentic-team.guard' 'pre_tool_use' '60'",
+        "timeoutSec": 65,
+        "__speckit_event__": true
+      }
+    ]
+  }
+}

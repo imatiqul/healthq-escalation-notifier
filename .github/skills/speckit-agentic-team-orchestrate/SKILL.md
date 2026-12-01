@@ -1,0 +1,1 @@
+../../../.specify/extensions/agentic-team/.specify-dev/extension-skills/speckit-agentic-team-orchestrate/SKILL.md

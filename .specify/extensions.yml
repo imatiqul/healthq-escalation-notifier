@@ -1,0 +1,24 @@
+installed:
+- agentic
+- agentic-team
+settings:
+  auto_execute_hooks: true
+hooks:
+  after_tasks:
+  - extension: agentic
+    command: speckit.agentic.trace
+    enabled: true
+    optional: true
+    priority: 10
+    prompt: Build the trace manifest for these tasks?
+    description: Generate trace-manifest.json so gate G4 has its evidence
+    condition: null
+  before_implement:
+  - extension: agentic
+    command: speckit.agentic.check
+    enabled: true
+    optional: false
+    priority: 10
+    prompt: Execute speckit.agentic.check?
+    description: Run the kit's checks before implementation starts
+    condition: null

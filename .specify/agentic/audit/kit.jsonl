@@ -1,0 +1,2 @@
+{"action":"kit.init","actor":{"id":"init","type":"kit"},"at":"2026-12-01T05:12:30Z","hash":"sha256:303f85f005bfbd1f5cc6d9c3f0dc7371eab48d10ade3dbcdc7f14db4d56fd379","prev":"sha256:0000000000000000000000000000000000000000000000000000000000000000","profile":"lite","seq":1}
+{"action":"team.init","actor":{"id":"agentic-team","type":"kit"},"at":"2026-12-01T05:12:30Z","hash":"sha256:e94c794027299821a62b66ff976ffe7d17ea5c7208e4ced9fcf1077bce8bdbd6","prev":"sha256:303f85f005bfbd1f5cc6d9c3f0dc7371eab48d10ade3dbcdc7f14db4d56fd379","runtimes":["copilot","sequential"],"seq":2}

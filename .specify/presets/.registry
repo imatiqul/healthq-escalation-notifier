@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "presets": {
+    "agentic-lite": {
+      "version": "0.1.0",
+      "source": "local",
+      "manifest_hash": "sha256:80f885c624e22e6ca266ce536ae4431fb0caa7921dc22b0bd183d7b9a199231b",
+      "enabled": true,
+      "priority": 10,
+      "registered_commands": {},
+      "registered_skills": {},
+      "installed_at": "2026-12-01T05:12:24.471583+00:00"
+    }
+  }
+}

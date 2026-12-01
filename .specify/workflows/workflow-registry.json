@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "workflows": {
+    "speckit": {
+      "name": "Full SDD Cycle",
+      "version": "1.0.2",
+      "description": "Runs specify \u2192 plan \u2192 tasks \u2192 implement with review gates",
+      "source": "bundled",
+      "installed_at": "2026-12-01T05:12:19.252683+00:00",
+      "updated_at": "2026-12-01T05:12:19.252697+00:00"
+    },
+    "agentic-sdd": {
+      "name": "Agentic SDD with human gates",
+      "version": "0.1.0",
+      "description": "specify \u2192 clarify \u2192 plan \u2192 tasks \u2192 implement \u2192 converge, pausing at gates G1\u2013G7 until a human approves through the enforcement channel",
+      "source": "agentic-spec-kit at eee22a0: workflows/agentic-sdd",
+      "installed_at": "2026-12-01T05:12:25.560961+00:00",
+      "updated_at": "2026-12-01T05:12:25.560985+00:00"
+    },
+    "agentic-sdd-team": {
+      "name": "Agentic SDD with an agent team",
+      "version": "0.3.0",
+      "description": "The Orchestrator dispatches each stage's agents, then the run pauses at gates G1-G7 until people approve through the enforcement channel",
+      "source": "agentic-spec-kit at eee22a0: workflows/agentic-sdd-team",
+      "installed_at": "2026-12-01T05:12:26.004085+00:00",
+      "updated_at": "2026-12-01T05:12:26.004099+00:00"
+    },
+    "agentic-sdd-sequential": {
+      "name": "Agentic SDD, one agent playing each role in turn",
+      "version": "0.3.0",
+      "description": "The same stages and gates as the team workflow, for any coding agent: one role per step, each step a new session, at most two rework rounds",
+      "source": "agentic-spec-kit at eee22a0: workflows/agentic-sdd-sequential",
+      "installed_at": "2026-12-01T05:12:26.462748+00:00",
+      "updated_at": "2026-12-01T05:12:26.462763+00:00"
+    }
+  }
+}

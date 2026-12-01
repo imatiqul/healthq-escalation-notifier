@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "extensions": {
+    "agentic": {
+      "version": "0.1.0",
+      "source": "local",
+      "manifest_hash": "sha256:8964d65c6bc80b19695da2d0a0b819c1b38fe954e1877473545d418c178ca21a",
+      "enabled": true,
+      "priority": 10,
+      "registered_commands": {},
+      "registered_skills": [
+        "speckit-agentic-guide",
+        "speckit-agentic-init",
+        "speckit-agentic-doctor",
+        "speckit-agentic-adopt",
+        "speckit-agentic-gate",
+        "speckit-agentic-waive",
+        "speckit-agentic-trace",
+        "speckit-agentic-check",
+        "speckit-agentic-verify"
+      ],
+      "installed_at": "2026-12-01T05:12:23.052635+00:00"
+    },
+    "agentic-team": {
+      "version": "0.3.0",
+      "source": "local",
+      "manifest_hash": "sha256:96f12981c2c13cf82bb73ac0130788b6b709720bb10a540fe10a7d7491966ea9",
+      "enabled": true,
+      "priority": 10,
+      "registered_commands": {},
+      "registered_skills": [
+        "speckit-agentic-team-orchestrate",
+        "speckit-agentic-team-role",
+        "speckit-agentic-team-guard"
+      ],
+      "installed_at": "2026-12-01T05:12:23.962298+00:00"
+    }
+  }
+}
