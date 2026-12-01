@@ -1,0 +1,16 @@
+schema: agentic-decision/1
+spec: 001-escalation-notice
+gate: G1
+decision: approve
+commit: 1994b7d5e629de8c8f7449adfa37af902c11df9d
+evidence:
+  hash: sha256:0e34ab38f5c2e0b02d9644faf413419be67d5e8d6b3178f6509e3d1b53e9dad6
+  files:
+  - specs/001-escalation-notice/briefs/G1.md
+  - specs/001-escalation-notice/spec.md
+approvals:
+- reviewer: imatiqul
+  role: product-owner
+  review_ref: pull/1#review-6125803361
+single_approver_exception: true
+audit_head: sha256:a190d043c73cf003859bd9096f5066be8a8428214d23ed486752b1141a35ccda
